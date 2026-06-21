@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goes Well With</title>
+    <link rel="icon" href="https://www.asianpaints.com/etc.clientlibs/apcolourcatalogue/clientlibs/clientlib-global/resources/images/Favicon.webp" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <span class="header-title">Goes Well With</span>
+            <span class="header-sub">Pick a color · find colors that pair with it</span>
+        </header>
+
+        <div class="controls">
+            <div class="controls-section">
+                <span class="controls-label">Pick your color</span>
+                <div class="picker-group">
+                    <input type="color" id="colorPicker" value="#B06A9F">
+                    <input type="text" id="hexInput" placeholder="#3498DB" maxlength="7">
+                </div>
+            </div>
+            <div class="divider"></div>
+            <div class="controls-section">
+                <span class="controls-label">Or try a preset</span>
+                <div class="trending-colors" id="trendingColors"></div>
+            </div>
+        </div>
+
+        <div class="palette" id="palette">
+            <div id="seedCol"></div>
+            <div id="complementaryColors" class="complement-cols"></div>
+        </div>
+
+        <div class="palette-preview" id="palettePreview" style="display:none;">
+            <div class="palette-preview-info">
+                <div class="preview-title">Palette Preview</div>
+                <div class="preview-sub">See how these colors work together</div>
+            </div>
+            <div class="palette-preview-strip" id="paletteStrip"></div>
+        </div>
+
+        <div class="loading-spinner" id="loadingSpinner" style="display:none;">
+            <div class="spinner"></div>
+        </div>
+        <div class="error-message" id="errorMessage" style="display:none;"></div>
+    </div>
+
+    <!-- <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="ap-catalogue.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
